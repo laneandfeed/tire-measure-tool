@@ -1,9 +1,9 @@
 # Tire Measure Tool
 
 A desktop tool for taking **real-world measurements from photos**: calibrate against a ruler in the image, then measure straight lines, curved contours and labelled polygon areas. Built with PyQt5 for tire cross-section and footprint analysis, but it works on any photo that contains a reference scale.
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/laneandfeed/tire-measure-tool/main?urlpath=desktop)
+
 ![Main window](docs/screenshots/main-window.png)
-<!-- Replace with a screenshot of the tool on a real photo. -->
+
 
 ## Features
 
