@@ -1,0 +1,4 @@
+jupyter-remote-desktop-proxy
+PyQt5>=5.15
+numpy
+opencv-python-headless
